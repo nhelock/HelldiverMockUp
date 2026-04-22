@@ -1,0 +1,49 @@
+[
+    
+    {
+        "partName": "HMG",
+        "armCompatibility": "dual",
+        "exoOrigin": "Patriot"
+    },
+    {
+        "partName": "Missile Launcher",
+        "armCompatibility": "dual",
+        "exoOrigin": "Patriot"
+    },
+    {
+        "partName": "Autocannon",
+        "armCompatibility": "dual",
+        "exoOrigin": "Emancipator"
+    },
+    {
+        "partName": "Autocannon",
+        "armCompatibility": "dual",
+        "exoOrigin": "Emancipator"
+    },
+    {
+        "partName": "AT Cannon",
+        "armCompatibility": "dual",
+        "exoOrigin": "Lumberer"
+    },
+    {
+        "partName": "Flamethrower",
+        "armCompatibility": "dual",
+        "exoOrigin": "Lumberer"
+    },
+    {
+        "partName": "Flamethrower",
+        "armCompatibility": "dual",
+        "exoOrigin": "Lumberer"
+    },
+    {
+        "partName": "Flak Cannon",
+        "armCompatibility": "dual",
+        "exoOrigin": "Breakthrough"
+    },
+    {
+        "partName": "Ballistic Shield",
+        "armCompatibility": "left",
+        "exoOrigin": "Breakthrough"
+    }
+
+]
